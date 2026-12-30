@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Netflix Clone</title>
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+
+<nav>
+
+    <h1 class="logo">NETFLIX</h1>
+
+    <button class="sign-in">
+        Sign In
+    </button>
+
+</nav>
+<div id="loader">
+    <div class="spinner"></div>
+</div>
+<!-- HERO SECTION -->
+
+<section id="hero">
+
+    <div class="hero-content">
+
+        <h1 id="hero-title"></h1>
+
+        <p id="hero-description"></p>
+
+        <div class="hero-buttons">
+
+            <button id="play-btn">
+                ▶ Play
+            </button>
+
+            <button id="info-btn">
+                ℹ More Info
+            </button>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- SEARCH -->
+
+<section class="search-section">
+
+  <h2>Search Movies</h2>
+
+  <input
+    type="text"
+    id="search"
+    placeholder="Search movies..."
+  >
+
+</section>
+
+<!-- SEARCH RESULTS -->
+
+<section
+    id="search-results-section"
+    style="display:none;"
+>
+
+    <h2> Search Results</h2>
+
+    <div
+        id="search-results"
+        class="movie-row"
+    ></div>
+
+</section>
+
+
+<!-- HOME CONTENT -->
+
+<div id="home-content">
+
+    <section class="movies-section">
+
+        <h2>🔥 Trending Now</h2>
+        <div id="trending" class="movie-row"></div>
+
+        <h2> Popular Movies</h2>
+        <div id="popular" class="movie-row"></div>
+
+        <h2>⭐ Top Rated</h2>
+        <div id="toprated" class="movie-row"></div>
+
+        <h2> TV Shows</h2>
+        <div id="tvshows" class="movie-row"></div>
+        <h2>▶ Continue Watching</h2>
+<div id="continue-watching" class="movie-row"></div>
+        <h2>❤My List</h2>
+      <div id="mylist" class="movie-row"></div>
+<h2> Comedy</h2>
+<div id="comedy" class="movie-row"></div>
+
+<h2>Romance</h2>
+<div id="romance" class="movie-row"></div>
+
+<h2> Horror</h2>
+<div id="horror" class="movie-row"></div>
+
+<h2> Science Fiction</h2>
+<div id="scifi" class="movie-row"></div>
+
+<h2>Drama</h2>
+<div id="drama" class="movie-row"></div>
+
+<h2> Animation</h2>
+<div id="animation" class="movie-row"></div>
+    </section>
+
+</div>
+
+<!-- MODAL -->
+
+<div id="movie-modal" class="modal">
+
+    <div class="modal-content">
+
+        <span id="close-modal">
+            &times;
+        </span>
+
+        <img id="modal-poster">
+
+        <h2 id="modal-title"></h2>
+
+        <p id="modal-rating"></p>
+
+        <p id="modal-date"></p>
+
+        <p id="modal-overview"></p>
+        <p id="modal-details"></p>
+<button id="watchlist-btn">
+Add to My List
+</button>
+
+<button id="trailer-btn">
+    Watch Trailer
+</button>
+
+<div id="trailer-container"></div>
+
+    </div>
+
+</div>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
